@@ -7,6 +7,9 @@ public class Calculator
     public int Division = 6;
 
     public void Calculate(){
-        // Add your code here
+Addition = Addition + 5;
+Subtraction = Subtraction - 1;
+Multiplication = Multiplication * 7;
+Division = Division / 2;
     }
 }
